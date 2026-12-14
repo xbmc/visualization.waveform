@@ -53,4 +53,8 @@ include_directories(${INCLUDES}
 
 build_addon(visualization.waveform WAVEFORM DEPLIBS)
 
+if(WIN32)
+  add_dependencies(${PROJECT_NAME} generate)
+endif()
+
 include(CPack)
